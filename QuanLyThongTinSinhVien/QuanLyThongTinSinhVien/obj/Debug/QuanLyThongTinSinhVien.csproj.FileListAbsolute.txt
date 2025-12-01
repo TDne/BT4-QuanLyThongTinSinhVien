@@ -1,0 +1,10 @@
+D:\C#\QuanLyThongTinSinhVien\QuanLyThongTinSinhVien\bin\Debug\QuanLyThongTinSinhVien.exe.config
+D:\C#\QuanLyThongTinSinhVien\QuanLyThongTinSinhVien\bin\Debug\QuanLyThongTinSinhVien.exe
+D:\C#\QuanLyThongTinSinhVien\QuanLyThongTinSinhVien\bin\Debug\QuanLyThongTinSinhVien.pdb
+D:\C#\QuanLyThongTinSinhVien\QuanLyThongTinSinhVien\obj\Debug\QuanLyThongTinSinhVien.csproj.AssemblyReference.cache
+D:\C#\QuanLyThongTinSinhVien\QuanLyThongTinSinhVien\obj\Debug\QuanLyThongTinSinhVien.Form1.resources
+D:\C#\QuanLyThongTinSinhVien\QuanLyThongTinSinhVien\obj\Debug\QuanLyThongTinSinhVien.Properties.Resources.resources
+D:\C#\QuanLyThongTinSinhVien\QuanLyThongTinSinhVien\obj\Debug\QuanLyThongTinSinhVien.csproj.GenerateResource.cache
+D:\C#\QuanLyThongTinSinhVien\QuanLyThongTinSinhVien\obj\Debug\QuanLyThongTinSinhVien.csproj.CoreCompileInputs.cache
+D:\C#\QuanLyThongTinSinhVien\QuanLyThongTinSinhVien\obj\Debug\QuanLyThongTinSinhVien.exe
+D:\C#\QuanLyThongTinSinhVien\QuanLyThongTinSinhVien\obj\Debug\QuanLyThongTinSinhVien.pdb
